@@ -1,3 +1,6 @@
+## Overview
+The following functions are part of the Bar Chart's Data Source method.
+
 ## barChart(_ barChart: BarChart, axisXGridLineActiveForItemAt index: Int) -> Bool?
 
 ### Description
