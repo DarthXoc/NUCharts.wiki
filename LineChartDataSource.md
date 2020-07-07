@@ -1,5 +1,5 @@
 ## Overview
-The following functions are part of the Line Chart's Delegate method.
+The following functions are part of the Line Chart's Data Source method.
 
 ## lineChart (_ lineChart: LineChart, axisXGridLineActiveForItemAt index: Int) -> Bool?
 
