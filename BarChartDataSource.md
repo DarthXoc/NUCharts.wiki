@@ -176,4 +176,4 @@ Asks the delegate for an array of values which will be drawn on the chart
 The requesting BarChart. 
 
 ### Return Value
-Outputs [Double].
+Outputs [Double]. If `nil`, an empty array will be used.
