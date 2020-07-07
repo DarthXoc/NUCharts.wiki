@@ -1,3 +1,6 @@
+## Overview
+The following functions are part of the Bar Chart's Delegate method.
+
 ## barChart(_ barChart: BarChart, didSelectItemAt index: Int)
 
 ### Description
