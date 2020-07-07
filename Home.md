@@ -1,5 +1,3 @@
-# NUCharts
-
 ## About
 A simple charting framework for iOS designed to produce beautiful and highly customizable charts. 
 
