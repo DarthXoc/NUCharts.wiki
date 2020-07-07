@@ -1,0 +1,179 @@
+## lineChart (_ lineChart: LineChart, axisXGridLineActiveForItemAt index: Int) -> Bool?
+
+### Description
+Asks the delegate whether the X-Axis grid line should be drawn on the left side of the UICollectionViewCell.
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs a Bool value. If the output is `nil`, the value as defined in `Settings.gridX.active` will be used.
+
+
+## lineChart(_ lineChart: LineChart, axisXGridLineColorForItemAt index: Int) -> UIColor?
+
+### Description
+Asks the delegate what the color of the X-Axis grid line drawn on the left side of the UICollectionViewCell should be.
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs a UIColor value. If the output is `nil`, the value as defined in `Settings.gridX.color` will be used.
+
+
+## lineChart(_ lineChart: LineChart, axisXGridLineStyleForItemAt index: Int) -> ChartCore.LineStyle?
+
+### Description
+Asks the delegate what the line style of the X-Axis grid line drawn on the left side of the UICollectionViewCell should be.
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs ChartCore.LineStyle. If the output is `nil`, the value as defined in `Settings.gridX.lineStyle` will be used.
+
+
+## lineChart(_ lineChart: LineChart, axisXGridLineWidthForItemAt index: Int) -> CGFloat?
+
+### Description
+Asks the delegate what the width of the X-Axis grid line drawn on the left side of the UICollectionViewCell should be.
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs CGFloat. If the output is `nil`, the value as defined in `Settings.gridX.width` will be used.
+
+
+## lineChart(_ lineChart: LineChart, sectionTitleForItemAt index: Int) -> String?
+
+### Description
+Asks the delegate for the title of this section, drawn to the right of the X-Axis grid line, should be
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs String. If the output is `nil`, an empty string will be used.
+
+
+## lineChart(_ lineChart: LineChart, sectionTitleColorForItemAt index: Int) -> UIColor?
+
+### Description
+Asks the delegate what the color of this section title text, drawn to the right of the X-Axis grid line, should be
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs UIColor. If the output is `nil`, the value as defined in `Settings.gridX.color` will be used.
+
+
+## lineChart(_ lineChart: LineChart, sectionTitleFontForItemAt index: Int) -> UIFont
+
+### Description
+Asks the delegate what the font of the section title text, drawn to the right of the X-Axis grid line, should be
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs UIFont. If the output is `nil`, `UIFont.preferredFont(forTextStyle: .caption1)` will be used.
+
+
+## lineChart(_ lineChart: LineChart, tooltipTitleForItemAt index: Int) -> String
+
+### Description
+Asks the delegate what the title for the tooltip should be
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs String. If the output is `nil`, `Index \(index)` will be used.
+
+
+## lineChart(_ lineChart: LineChart, tooltipValueForItemAt index: Int) -> String
+
+### Description
+Asks the delegate what the value for the tooltip should be
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs String. If the output is `nil`, the value of the payload at this index will be used.
+
+
+## numberOfItems(in lineChart: LineChart) -> Int
+
+### Description
+Asks the delegate for the number of items that will be drawn on the chart
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+### Return Value
+Outputs Int.
+
+
+## values(for lineChart: LineChart) -> [Double]
+
+### Description
+Asks the delegate for an array of values which will be drawn on the chart
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+### Return Value
+Outputs [Double]. If `nil`, an empty array will be used.
