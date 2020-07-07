@@ -6,3 +6,6 @@ Bar Charts are built on top of a UICollectionView for memory management and perf
 ## Methods
 - [[DataSource|BarChartDataSource]]
 - [[Delegate|BarChartDelegate]]
+
+## Variables
+- [[Settings|]]
