@@ -1,3 +1,6 @@
+## Overview
+The following functions are part of the Line Chart's Delegate method.
+
 ## lineChart(_ lineChart: LineChart, didSelectItemAt index: Int)
 
 ### Description
