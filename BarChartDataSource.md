@@ -30,3 +30,150 @@ The index value of the requesting item.
 
 ### Return Value
 Outputs a UIColor value. If the output is `nil`, the value as defined in `Settings.gridX.color` will be used.
+
+
+## barChart(_ barChart: BarChart, axisXGridLineStyleForItemAt index: Int) -> ChartCore.LineStyle?
+
+### Description
+Asks the delegate what the line style of the X-Axis grid line drawn on the left side of the UICollectionViewCell should be.
+
+### Parameters
+
+**barChart**  
+The requesting BarChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs ChartCore.LineStyle. If the output is `nil`, the value as defined in `Settings.gridX.lineStyle` will be used.
+
+
+## barChart(_ barChart: BarChart, axisXGridLineWidthForItemAt index: Int) -> CGFloat?
+
+### Description
+Asks the delegate what the width of the X-Axis grid line drawn on the left side of the UICollectionViewCell should be.
+
+### Parameters
+
+**barChart**  
+The requesting BarChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs CGFloat. If the output is `nil`, the value as defined in `Settings.gridX.width` will be used.
+
+
+## barChart(_ barChart: BarChart, sectionTitleForItemAt index: Int) -> String?
+
+### Description
+Asks the delegate for the title of this section, drawn to the right of the X-Axis grid line, should be
+
+### Parameters
+
+**barChart**  
+The requesting BarChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs String. If the output is `nil`, an empty string will be used.
+
+
+## barChart(_ barChart: BarChart, sectionTitleColorForItemAt index: Int) -> UIColor?
+
+### Description
+Asks the delegate what the color of this section title text, drawn to the right of the X-Axis grid line, should be
+
+### Parameters
+
+**barChart**  
+The requesting BarChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs UIColor. If the output is `nil`, the value as defined in `Settings.gridX.color` will be used.
+
+
+## barChart(_ barChart: BarChart, sectionTitleFontForItemAt index: Int) -> UIFont
+
+### Description
+Asks the delegate what the font of the section title text, drawn to the right of the X-Axis grid line, should be
+
+### Parameters
+
+**barChart**  
+The requesting BarChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs UIFont. If the output is `nil`, `UIFont.preferredFont(forTextStyle: .caption1)` will be used.
+
+
+## barChart(_ barChart: BarChart, tooltipTitleForItemAt index: Int) -> String
+
+### Description
+Asks the delegate what the title for the tooltip should be
+
+### Parameters
+
+**barChart**  
+The requesting BarChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs String. If the output is `nil`, `Index \(index)` will be used.
+
+
+## barChart(_ barChart: BarChart, tooltipValueForItemAt index: Int) -> String
+
+### Description
+Asks the delegate what the value for the tooltip should be
+
+### Parameters
+
+**barChart**  
+The requesting BarChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs String. If the output is `nil`, the value of the payload at this index will be used.
+
+
+## numberOfItems(in barChart: BarChart) -> Int
+
+### Description
+Asks the delegate for the number of items that will be drawn on the chart
+
+### Parameters
+
+**barChart**  
+The requesting BarChart. 
+
+### Return Value
+Outputs Int.
+
+
+## values(for barChart: BarChart) -> [Double]
+
+### Description
+Asks the delegate for an array of values which will be drawn on the chart
+
+### Parameters
+
+**barChart**  
+The requesting BarChart. 
+
+### Return Value
+Outputs [Double].
