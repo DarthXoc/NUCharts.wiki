@@ -4,8 +4,8 @@ Bar charts display vertical bars either above or below the zero axis that repres
 Bar Charts are built on top of a UICollectionView for memory management and performance. 
 
 ## Method Reference
-- [[DataSource|BarChartDataSource]]
-- [[Delegate|BarChartDelegate]]
+- [[DataSource|Bar-Chart-Data-Source]]
+- [[Delegate|Bar-Chart-Delegate]]
 
 ## Settings
 | Name | Type | Default Value | Description |
