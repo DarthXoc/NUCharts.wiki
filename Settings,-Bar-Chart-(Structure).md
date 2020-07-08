@@ -9,7 +9,7 @@ Properties used to configure a chart's settings
 | --- | --- | --- | --- |
 | backgroundColor | [UIColor](https://developer.apple.com/documentation/uikit/uicolor) | .secondarySystemBackground | The chart's background color |
 | bar | [[Bar\|Bar-(Structure)]] | Bar() | Properties used in configuring the bars on a bar chart |
-| border | [[Border\|Border-(Structure)] | Border() | The chart's border |
+| border | [[Border\|Border-(Structure)]] | Border() | The chart's border |
 | cornerRadius | [CGFloat](https://developer.apple.com/documentation/coregraphics/cgfloat) | 8.0 | The chart's corner radius |
 | gridX | [[Grid\|Grid-(Structure)]] | ChartCore.Grid(lineStyle: .dashed) | Properties used in configuring the grid on the x-axis |
 | gridY | [[Grid\|Grid-(Structure)]] | ChartCore.Grid() | Properties used in configuring the grid on the y-axis |
