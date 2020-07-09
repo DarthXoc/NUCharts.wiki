@@ -1,7 +1,7 @@
 ## Overview
 The following functions are part of the Bar Chart's Delegate method.
 
-## barChart(_ barChart: BarChart, didSelectItemAt index: Int)
+## barChart(_ barChart: BarChart, didSelectItemAt index: Int?)
 
 ### Description
 Informs the delegate the the item at the specified index was selected.
