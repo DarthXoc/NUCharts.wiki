@@ -1,7 +1,7 @@
 ## Overview
 The following functions are part of the Line Chart's Delegate method.
 
-## lineChart(_ lineChart: LineChart, didSelectItemAt index: Int)
+## lineChart(_ lineChart: LineChart, didSelectItemAt index: Int?)
 
 ### Description
 Informs the delegate the the item at the specified index was selected.
