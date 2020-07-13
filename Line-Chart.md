@@ -4,7 +4,7 @@ Line Charts display a line drawn between points either above or below the zero a
 Line Charts are built on top of a UICollectionView for memory management and performance. 
 
 ## Method Reference
-- [[DataSource|Line-Chart-(Data-Source)]]
+- [[Data Source|Line-Chart-(Data-Source)]]
 - [[Delegate|Line-Chart-(Delegate)]]
 
 ## Variables
