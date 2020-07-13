@@ -1,0 +1,80 @@
+## Overview
+The following functions are part of the Pie Chart's Data Source method.
+
+## pieChart(_ pieChart: PieChart, colorForItemAt index: Int, selected boolSelected: Bool) -> UIColor
+
+### Description
+Asks the delegate what the color of the slice should be
+
+### Parameters
+
+**pieChart**  
+The requesting PieChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs a UIColor value. If this method is not implemented, the value as defined in `Settings.slice.color` will be used and stepped down incrimentally.
+
+
+## pieChart(_ pieChart: PieChart, tooltipTitleForItemAt index: Int) -> String
+
+### Description
+Asks the delegate what the title for the tooltip should be
+
+### Parameters
+
+**pieChart**  
+The requesting PieChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs String. If the output is `nil`, `Index \(index)` will be used.
+
+
+## pieChart(_ pieChart: PieChart, tooltipValueForItemAt index: Int) -> String
+
+### Description
+Asks the delegate what the value for the tooltip should be
+
+### Parameters
+
+**pieChart**  
+The requesting PieChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs String. If the output is `nil`, the value of the payload at this index will be used.
+
+
+## numberOfItems(in pieChart: PieChart) -> Int
+
+### Description
+Asks the delegate for the number of items that will be drawn on the chart
+
+### Parameters
+
+**pieChart**  
+The requesting PieChart. 
+
+### Return Value
+Outputs Int.
+
+
+## values(for pieChart: PieChart) -> [Double]
+
+### Description
+Asks the delegate for an array of values which will be drawn on the chart
+
+### Parameters
+
+**pieChart**  
+The requesting PieChart. 
+
+### Return Value
+Outputs [Double]. If `nil`, an empty array will be used.
