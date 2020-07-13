@@ -4,7 +4,7 @@ Pie Charts display slices (or wedges) that represent their data in either full-p
 Bar Charts are rendered directly on top of a UIView as they are not intended to display large or complex data sets. 
 
 ## Method Reference
-- [[DataSource|Pie-Chart-(Data-Source)]]
+- [[Data Source|Pie-Chart-(Data-Source)]]
 - [[Delegate|Pie-Chart-(Delegate)]]
 
 ## Variables
