@@ -1,4 +1,4 @@
-# Segment
+# Segment (Structure)
 
 ## Description
 Properties used in the drawing segments on the cart
