@@ -1,4 +1,4 @@
-# Tooltip
+# Tooltip (Structure)
 
 ## Description
 Properties used in the drawing of tooltips
