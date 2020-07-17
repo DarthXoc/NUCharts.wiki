@@ -1,3 +1,5 @@
+# Bar Chart (Data Source)
+
 ## Overview
 The following functions are part of the Bar Chart's Data Source method.
 
