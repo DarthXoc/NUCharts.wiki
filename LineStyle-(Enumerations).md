@@ -1,4 +1,4 @@
-# LineStyle
+# LineStyle (Enumerations)
 
 ## Values
 
