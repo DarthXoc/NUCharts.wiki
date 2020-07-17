@@ -1,4 +1,4 @@
-# PieType
+# PieType (Enumerations)
 
 ## Values
 
