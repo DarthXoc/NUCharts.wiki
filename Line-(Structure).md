@@ -1,4 +1,4 @@
-# Line
+# Line (Structure)
 
 ## Description
 Properties used in the drawing of lines
