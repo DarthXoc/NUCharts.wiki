@@ -1,4 +1,4 @@
-# Bar
+# Bar (Structure)
 
 ## Description
 Properties used in the drawing of bars on a bar chart
