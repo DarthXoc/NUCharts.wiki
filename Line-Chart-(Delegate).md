@@ -1,3 +1,5 @@
+# Line Chart (Delegate)
+
 ## Overview
 The following functions are part of the Line Chart's Delegate method.
 
