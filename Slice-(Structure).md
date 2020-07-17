@@ -1,4 +1,4 @@
-# Slice
+# Slice (Structure)
 
 ## Description
 Used in the drawing of slices
