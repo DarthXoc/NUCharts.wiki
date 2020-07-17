@@ -1,4 +1,4 @@
-# Point
+# Point (Structure)
 
 ## Description
 Properties used in the drawing of points on a line
