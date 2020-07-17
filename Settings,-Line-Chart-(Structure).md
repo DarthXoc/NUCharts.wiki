@@ -1,4 +1,4 @@
-# Settings, Line Chart
+# Settings, Line Chart (Structure)
 
 ## Description
 Properties used to configure a chart's settings
