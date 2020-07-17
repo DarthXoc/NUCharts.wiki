@@ -1,4 +1,4 @@
-# Settings, Bar Chart
+# Settings, Bar Chart (Structure)
 
 ## Description
 Properties used to configure a chart's settings
