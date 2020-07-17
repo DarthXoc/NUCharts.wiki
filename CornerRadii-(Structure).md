@@ -1,4 +1,4 @@
-# CornerRadii
+# CornerRadii (Structure)
 
 ## Description
 Corner radius values for each of the four corners
