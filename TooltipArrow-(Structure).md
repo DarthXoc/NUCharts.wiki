@@ -1,4 +1,4 @@
-# TooltipArrow
+# TooltipArrow (Structure)
 
 ## Description
 Properties used in drawing the tooltip's arrow
