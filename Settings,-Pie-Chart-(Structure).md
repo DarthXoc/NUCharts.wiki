@@ -1,4 +1,4 @@
-# Settings, Pie Chart
+# Settings, Pie Chart (Structure)
 
 ## Description
 Properties used to configure a chart's settings
