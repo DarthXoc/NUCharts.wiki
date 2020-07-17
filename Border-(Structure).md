@@ -1,4 +1,4 @@
-# Border
+# Border (Structure)
 
 ## Description
 Used in the drawing of borders
