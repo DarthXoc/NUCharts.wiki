@@ -1,3 +1,5 @@
+# Bar Chart (Delegate)
+
 ## Overview
 The following functions are part of the Bar Chart's Delegate method.
 
