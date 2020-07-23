@@ -3,6 +3,20 @@
 ## Overview
 The following functions are part of the Pie Chart's Data Source method.
 
+## numberOfItems(in pieChart: PieChart) -> Int
+
+### Description
+Asks the delegate for the number of items that will be drawn on the chart
+
+### Parameters
+
+**pieChart**  
+The requesting PieChart. 
+
+### Return Value
+Outputs Int.
+
+
 ## pieChart(_ pieChart: PieChart, colorForItemAt index: Int, selected boolSelected: Bool) -> UIColor
 
 ### Description
@@ -54,29 +68,18 @@ The index value of the requesting item.
 Outputs String. If the output is `nil`, the value of the payload at this index will be used.
 
 
-## numberOfItems(in pieChart: PieChart) -> Int
+## pieChart(_ pieChart: PieChart, valueForItemAt index: Int) -> Double
 
 ### Description
-Asks the delegate for the number of items that will be drawn on the chart
+Asks the delegate for the value at the specified index
 
 ### Parameters
 
 **pieChart**  
 The requesting PieChart. 
 
-### Return Value
-Outputs Int.
-
-
-## values(for pieChart: PieChart) -> [Double]
-
-### Description
-Asks the delegate for an array of values which will be drawn on the chart
-
-### Parameters
-
-**pieChart**  
-The requesting PieChart. 
+**index**  
+The index value of the requesting item.
 
 ### Return Value
-Outputs [Double]. If `nil`, an empty array will be used.
+Outputs Double
