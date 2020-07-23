@@ -156,6 +156,51 @@ The index value of the requesting item.
 Outputs String. If the output is `nil`, the value of the payload at this index will be used.
 
 
+## barChart(_ barChart: BarChart, valueForItemAt index: Int) -> Double
+
+### Description
+Asks the delegate for the value at the specified index
+
+### Parameters
+
+**barChart**  
+The requesting BarChart.
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs Double.
+
+
+## maxValue(in barChart: BarChart) -> Double
+
+### Description
+Asks the delegate for the max value of the chart
+
+### Parameters
+
+**barChart**  
+The requesting BarChart.
+
+### Return Value
+Outputs Double.
+
+
+## minValue(in barChart: BarChart) -> Double
+
+### Description
+Asks the delegate for the min value of the chart
+
+### Parameters
+
+**barChart**  
+The requesting BarChart.
+
+### Return Value
+Outputs Double.
+
+
 ## numberOfItems(in barChart: BarChart) -> Int
 
 ### Description
@@ -168,17 +213,3 @@ The requesting BarChart.
 
 ### Return Value
 Outputs Int.
-
-
-## values(for barChart: BarChart) -> [Double]
-
-### Description
-Asks the delegate for an array of values which will be drawn on the chart
-
-### Parameters
-
-**barChart**  
-The requesting BarChart. 
-
-### Return Value
-Outputs [Double]. If `nil`, an empty array will be used.
