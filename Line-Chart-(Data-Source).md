@@ -156,6 +156,51 @@ The index value of the requesting item.
 Outputs String. If the output is `nil`, the value of the payload at this index will be used.
 
 
+## lineChart(_ lineChart: LineChart, valueForItemAt index: Int) -> Double
+
+### Description
+Asks the delegate for the value at the specified index
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs Double.
+
+
+## maxValue(in lineChart: LineChart) -> Double
+
+### Description
+Asks the delegate for the max value of the chart
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+### Return Value
+Outputs Double.
+
+
+## minValue(in lineChart: LineChart) -> Double
+
+### Description
+Asks the delegate for the min value of the chart
+
+### Parameters
+
+**lineChart**  
+The requesting LineChart. 
+
+### Return Value
+Outputs Double.
+
+
 ## numberOfItems(in lineChart: LineChart) -> Int
 
 ### Description
@@ -167,18 +212,4 @@ Asks the delegate for the number of items that will be drawn on the chart
 The requesting LineChart. 
 
 ### Return Value
-Outputs Int.
-
-
-## values(for lineChart: LineChart) -> [Double]
-
-### Description
-Asks the delegate for an array of values which will be drawn on the chart
-
-### Parameters
-
-**lineChart**  
-The requesting LineChart. 
-
-### Return Value
-Outputs [Double]. If `nil`, an empty array will be used.
+Outputs Int.\
