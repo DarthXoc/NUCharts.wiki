@@ -10,4 +10,5 @@ Bar Charts are built on top of a UICollectionView for memory management and perf
 - [[Delegate|Bar-Chart-(Delegate)]]
 
 ## Variables
-- [[Settings\|Settings,-Bar-Chart-(Structure)]]
+- [[settings\|Settings,-Bar-Chart-(Structure)]]
+- [[selectedIndex\|selectedIndex-(Property)]]
