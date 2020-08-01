@@ -10,4 +10,5 @@ Bar Charts are rendered directly on top of a UIView as they are not intended to 
 - [[Delegate|Pie-Chart-(Delegate)]]
 
 ## Variables
-- [[Settings\|Settings,-Pie-Chart-(Structure)]]
+- [[selectedIndex\|selectedIndex-(Property)]]
+- [[settings\|Settings,-Pie-Chart-(Structure)]]
