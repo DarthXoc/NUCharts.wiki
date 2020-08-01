@@ -10,4 +10,5 @@ Line Charts are built on top of a UICollectionView for memory management and per
 - [[Delegate|Line-Chart-(Delegate)]]
 
 ## Variables
-- [[Settings\|Settings,-Line-Chart-(Structure)]]
+- [[selectedIndex\|selectedIndex-(Property)]]
+- [[settings\|Settings,-Line-Chart-(Structure)]]
