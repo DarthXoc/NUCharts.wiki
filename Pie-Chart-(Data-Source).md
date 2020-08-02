@@ -17,10 +17,27 @@ The requesting PieChart.
 Outputs Int.
 
 
-## pieChart(_ pieChart: PieChart, colorForItemAt index: Int, selected boolSelected: Bool) -> UIColor
+## pieChart(_ pieChart: PieChart, backgroundColorForItemAt index: Int, selected boolSelected: Bool) -> UIColor
 
 ### Description
-Asks the delegate what the color of the slice should be
+Asks the delegate what the background color of the slice should be
+
+### Parameters
+
+**pieChart**  
+The requesting PieChart. 
+
+**index**  
+The index value of the requesting item.
+
+### Return Value
+Outputs a UIColor value. If this method is not implemented, `UIColor.opaqueSeparator` will be used.
+
+
+## pieChart(_ pieChart: PieChart, fillColorForItemAt index: Int, selected boolSelected: Bool) -> UIColor
+
+### Description
+Asks the delegate what the fill color of the slice should be
 
 ### Parameters
 
