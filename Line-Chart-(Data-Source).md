@@ -6,7 +6,7 @@ The following functions are part of the Line Chart's Data Source method.
 ## lineChart (_ lineChart: LineChart, axisXGridLineActiveForItemAt index: Int) -> Bool?
 
 ### Description
-Asks the delegate whether the X-Axis grid line should be drawn on the left side of the UICollectionViewCell.
+Asks the data source whether the X-Axis grid line should be drawn on the left side of the UICollectionViewCell.
 
 ### Parameters
 
@@ -23,7 +23,7 @@ Outputs a Bool value. If the output is `nil`, the value as defined in `Settings.
 ## lineChart(_ lineChart: LineChart, axisXGridLineColorForItemAt index: Int) -> UIColor?
 
 ### Description
-Asks the delegate what the color of the X-Axis grid line drawn on the left side of the UICollectionViewCell should be.
+Asks the data source what the color of the X-Axis grid line drawn on the left side of the UICollectionViewCell should be.
 
 ### Parameters
 
@@ -40,7 +40,7 @@ Outputs a UIColor value. If the output is `nil`, the value as defined in `Settin
 ## lineChart(_ lineChart: LineChart, axisXGridLineStyleForItemAt index: Int) -> ChartCore.LineStyle?
 
 ### Description
-Asks the delegate what the line style of the X-Axis grid line drawn on the left side of the UICollectionViewCell should be.
+Asks the data source what the line style of the X-Axis grid line drawn on the left side of the UICollectionViewCell should be.
 
 ### Parameters
 
@@ -57,7 +57,7 @@ Outputs ChartCore.LineStyle. If the output is `nil`, the value as defined in `Se
 ## lineChart(_ lineChart: LineChart, axisXGridLineWidthForItemAt index: Int) -> CGFloat?
 
 ### Description
-Asks the delegate what the width of the X-Axis grid line drawn on the left side of the UICollectionViewCell should be.
+Asks the data source what the width of the X-Axis grid line drawn on the left side of the UICollectionViewCell should be.
 
 ### Parameters
 
@@ -74,7 +74,7 @@ Outputs CGFloat. If the output is `nil`, the value as defined in `Settings.gridX
 ## lineChart(_ lineChart: LineChart, sectionTitleForItemAt index: Int) -> String?
 
 ### Description
-Asks the delegate for the title of this section, drawn to the right of the X-Axis grid line, should be
+Asks the data source for the title of this section, drawn to the right of the X-Axis grid line, should be
 
 ### Parameters
 
@@ -91,7 +91,7 @@ Outputs String. If the output is `nil`, an empty string will be used.
 ## lineChart(_ lineChart: LineChart, sectionTitleColorForItemAt index: Int) -> UIColor?
 
 ### Description
-Asks the delegate what the color of this section title text, drawn to the right of the X-Axis grid line, should be
+Asks the data source what the color of this section title text, drawn to the right of the X-Axis grid line, should be
 
 ### Parameters
 
@@ -108,7 +108,7 @@ Outputs UIColor. If the output is `nil`, the value as defined in `Settings.gridX
 ## lineChart(_ lineChart: LineChart, sectionTitleFontForItemAt index: Int) -> UIFont
 
 ### Description
-Asks the delegate what the font of the section title text, drawn to the right of the X-Axis grid line, should be
+Asks the data source what the font of the section title text, drawn to the right of the X-Axis grid line, should be
 
 ### Parameters
 
@@ -125,7 +125,7 @@ Outputs UIFont. If the output is `nil`, `UIFont.preferredFont(forTextStyle: .cap
 ## lineChart(_ lineChart: LineChart, tooltipTitleForItemAt index: Int) -> String
 
 ### Description
-Asks the delegate what the title for the tooltip should be
+Asks the data source what the title for the tooltip should be
 
 ### Parameters
 
@@ -142,7 +142,7 @@ Outputs String. If the output is `nil`, `Index \(index)` will be used.
 ## lineChart(_ lineChart: LineChart, tooltipValueForItemAt index: Int) -> String
 
 ### Description
-Asks the delegate what the value for the tooltip should be
+Asks the data source what the value for the tooltip should be
 
 ### Parameters
 
@@ -159,7 +159,7 @@ Outputs String. If the output is `nil`, the value of the payload at this index w
 ## lineChart(_ lineChart: LineChart, valueForItemAt index: Int) -> Double
 
 ### Description
-Asks the delegate for the value at the specified index
+Asks the data source for the value at the specified index
 
 ### Parameters
 
@@ -176,7 +176,7 @@ Outputs Double.
 ## maxValue(in lineChart: LineChart) -> Double
 
 ### Description
-Asks the delegate for the max value of the chart
+Asks the data source for the max value of the chart
 
 ### Parameters
 
@@ -190,7 +190,7 @@ Outputs Double.
 ## minValue(in lineChart: LineChart) -> Double
 
 ### Description
-Asks the delegate for the min value of the chart
+Asks the data source for the min value of the chart
 
 ### Parameters
 
@@ -204,7 +204,7 @@ Outputs Double.
 ## numberOfItems(in lineChart: LineChart) -> Int
 
 ### Description
-Asks the delegate for the number of items that will be drawn on the chart
+Asks the data source for the number of items that will be drawn on the chart
 
 ### Parameters
 
@@ -212,4 +212,4 @@ Asks the delegate for the number of items that will be drawn on the chart
 The requesting LineChart. 
 
 ### Return Value
-Outputs Int.\
+Outputs Int.
