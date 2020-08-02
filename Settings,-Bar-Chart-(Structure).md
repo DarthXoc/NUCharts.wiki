@@ -15,5 +15,6 @@ Properties used to configure a chart's settings
 | gridY | [[Grid\|Grid-(Structure)]] | ChartCore.Grid() | Properties used in configuring the grid on the y-axis |
 | gridYAxis | [[Grid\|Grid-(Structure)]] | ChartCore.Grid(color: .systemRed, width: 1.0) | Properties used in configuring the axis lines on the y-axis |
 | initialScrollLocation | [[ScrollLocation\|ScrollLocation-(Enumerations)]] | .left | The chart's initial scroll location after it has been drawn |
+| overscroll | [Bool](https://developer.apple.com/documentation/swift/bool) | true | Determines if a chart will show a bounce effect on an overscroll event |
 | padding | [UIEdgeInsets](https://developer.apple.com/documentation/uikit/uiedgeinsets) | UIEdgeInsets(top: 8.0, left: 8.0, bottom: 8.0, right: 8.0) | Padding applied to the left, top, right and bottom edges of the chart |
 | tooltip | [[Tooltip\|Tooltip-(Structure)]] | Tooltip() | Properties used in the drawing of tooltips |
