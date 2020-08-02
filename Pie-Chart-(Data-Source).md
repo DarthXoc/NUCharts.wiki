@@ -6,7 +6,7 @@ The following functions are part of the Pie Chart's Data Source method.
 ## numberOfItems(in pieChart: PieChart) -> Int
 
 ### Description
-Asks the delegate for the number of items that will be drawn on the chart
+Asks the data source for the number of items that will be drawn on the chart
 
 ### Parameters
 
@@ -20,7 +20,7 @@ Outputs Int.
 ## pieChart(_ pieChart: PieChart, backgroundColorForItemAt index: Int, selected boolSelected: Bool) -> UIColor
 
 ### Description
-Asks the delegate what the background color of the slice should be
+Asks the data source what the background color of the slice should be
 
 ### Parameters
 
@@ -37,7 +37,7 @@ Outputs a UIColor value. If this method is not implemented, `UIColor.opaqueSepar
 ## pieChart(_ pieChart: PieChart, fillColorForItemAt index: Int, selected boolSelected: Bool) -> UIColor
 
 ### Description
-Asks the delegate what the fill color of the slice should be
+Asks the data source what the fill color of the slice should be
 
 ### Parameters
 
@@ -54,7 +54,7 @@ Outputs a UIColor value. If this method is not implemented, the value as defined
 ## pieChart(_ pieChart: PieChart, tooltipTitleForItemAt index: Int) -> String
 
 ### Description
-Asks the delegate what the title for the tooltip should be
+Asks the data source what the title for the tooltip should be
 
 ### Parameters
 
@@ -71,7 +71,7 @@ Outputs String. If the output is `nil`, `Index \(index)` will be used.
 ## pieChart(_ pieChart: PieChart, tooltipValueForItemAt index: Int) -> String
 
 ### Description
-Asks the delegate what the value for the tooltip should be
+Asks the data source what the value for the tooltip should be
 
 ### Parameters
 
@@ -88,7 +88,7 @@ Outputs String. If the output is `nil`, the value of the payload at this index w
 ## pieChart(_ pieChart: PieChart, valueForItemAt index: Int) -> Double
 
 ### Description
-Asks the delegate for the value at the specified index
+Asks the data source for the value at the specified index
 
 ### Parameters
 
