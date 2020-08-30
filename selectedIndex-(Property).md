@@ -1,4 +1,7 @@
 # selectedIndex: Int?
 
 ## Description
-Returns the currently selected index if an index is selected, or nil if no index is currently selected.
+Gets or sets the currently selected index. If no index is currently selected, nil is returned.
+
+### Note
+This property must be set prior to calling a chart's draw function.
